@@ -300,7 +300,7 @@ function Services({ c }) {
                         <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
                         <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
                       </svg>
-                      @venture.code
+                      @v.code_chuo
                     </a>
                   )}
                 </div>
@@ -401,11 +401,11 @@ function Contact({ c, accent }) {
             <Reveal delay={2}>
               <div className="ca-item">
                 <span className="ca-k">EMAIL</span>
-                <span className="ca-v"><a href="mailto:hello@venture-code.dev">v.code-project@gmail.com</a></span>
+                <span className="ca-v"><a href="mailto:venturecode.chuo@gmail.com">venturecode.chuo@gmail.com</a></span>
               </div>
               <div className="ca-item">
                 <span className="ca-k">{c.footer.sns_label}</span>
-                <span className="ca-v"><a href="#">@v.code-chuo</a> <span style={{ color: "var(--text-faint)" }}>(Instagram)</span></span>
+                <span className="ca-v"><a href="https://www.instagram.com/v.code_chuo/" target="_blank" rel="noopener noreferrer">@v.code_chuo</a> <span style={{ color: "var(--text-faint)" }}>(Instagram)</span></span>
               </div>
               <div className="ca-item">
                 <span className="ca-k">COST</span>
@@ -447,8 +447,8 @@ function Footer({ c }) {
           </div>
           <div className="footer-col">
             <h4>{f.contact_label}</h4>
-            <a href="mailto:hello@venture-code.dev">hello@venture-code.dev</a>
-            <a href="#">@venture.code</a>
+            <a href="mailto:venturecode.chuo@gmail.com">venturecode.chuo@gmail.com</a>
+            <a href="https://www.instagram.com/v.code_chuo/" target="_blank" rel="noopener noreferrer">@v.code_chuo</a>
             <span className="fc-line" style={{ color: "var(--accent)" }}>¥0 — 完全無料</span>
           </div>
         </div>
